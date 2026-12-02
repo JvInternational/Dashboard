@@ -8039,6 +8039,66 @@
       "TIEMPO MUERTO (MINS)": 60,
       "MOTIVO": "SET UP",
       "COMENTARIOS": "SE BAJO EL DISEÑO DE MAQ 4"
+    },
+    {
+      "FOLIO": 536,
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "NO. WO": 191080,
+      "ESTILO": "HDFCEUKBTT",
+      "CANT. COLORES": 13,
+      "TIPO DE PRENDA": "SUDADERA GORRO",
+      "TIPO DE HIT": "FRENTE",
+      "NO. MAQUINA": 1,
+      "TOTAL": 3165,
+      "ESPECIALIDAD": "",
+      "TIEMPO MUERTO (MINS)": 80,
+      "MOTIVO": "SET UP",
+      "COMENTARIOS": "SETUP (60MIN) + CAMBIO PAPEL (20MIN)"
+    },
+    {
+      "FOLIO": 537,
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "NO. WO": 54395,
+      "ESTILO": "MGN944",
+      "CANT. COLORES": 1,
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "TIPO DE HIT": "FRENTE",
+      "NO. MAQUINA": 2,
+      "TOTAL": 76,
+      "ESPECIALIDAD": "",
+      "TIEMPO MUERTO (MINS)": "",
+      "MOTIVO": "",
+      "COMENTARIOS": ""
+    },
+    {
+      "FOLIO": 538,
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "NO. WO": 54412,
+      "ESTILO": "WGN1555",
+      "CANT. COLORES": 4,
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "TIPO DE HIT": "FRENTE",
+      "NO. MAQUINA": 2,
+      "TOTAL": 1717,
+      "ESPECIALIDAD": "",
+      "TIEMPO MUERTO (MINS)": 30,
+      "MOTIVO": "SET UP",
+      "COMENTARIOS": ""
+    },
+    {
+      "FOLIO": 539,
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "NO. WO": 54415,
+      "ESTILO": "WGN1571",
+      "CANT. COLORES": 2,
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "TIPO DE HIT": "FRENTE",
+      "NO. MAQUINA": 2,
+      "TOTAL": 495,
+      "ESPECIALIDAD": "",
+      "TIEMPO MUERTO (MINS)": 15,
+      "MOTIVO": "SET UP",
+      "COMENTARIOS": ""
     }
   ],
   "Neck": [
@@ -11710,6 +11770,66 @@
       "TIPO DE PRENDA": "SUDADERA GORRO",
       "NO. MAQUINA": 1,
       "TOTAL": 1142,
+      "COMENTARIOS": ""
+    },
+    {
+      "FOLIO": 368,
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "NO. WO": 191080,
+      "ESTILO": "HDFCEUKBTT",
+      "TIPO DE PRENDA": "SUDADERA GORRO",
+      "NO. MAQUINA": 4,
+      "TOTAL": 861,
+      "COMENTARIOS": ""
+    },
+    {
+      "FOLIO": 369,
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "NO. WO": 54415,
+      "ESTILO": "WGN1571",
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "NO. MAQUINA": 4,
+      "TOTAL": 496,
+      "COMENTARIOS": ""
+    },
+    {
+      "FOLIO": 370,
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "NO. WO": 54394,
+      "ESTILO": "SNY153",
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "NO. MAQUINA": 4,
+      "TOTAL": 334,
+      "COMENTARIOS": ""
+    },
+    {
+      "FOLIO": 371,
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "NO. WO": 191080,
+      "ESTILO": "HDFCEUKBTT",
+      "TIPO DE PRENDA": "SUDADERA GORRO",
+      "NO. MAQUINA": 3,
+      "TOTAL": 2291,
+      "COMENTARIOS": ""
+    },
+    {
+      "FOLIO": 372,
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "NO. WO": 54395,
+      "ESTILO": "MGN944",
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "NO. MAQUINA": 1,
+      "TOTAL": 444,
+      "COMENTARIOS": ""
+    },
+    {
+      "FOLIO": 373,
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "NO. WO": 54412,
+      "ESTILO": "WGN1555",
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "NO. MAQUINA": 1,
+      "TOTAL": 639,
       "COMENTARIOS": ""
     }
   ],
@@ -40360,7 +40480,7 @@
       "NO. MAQUINA": 2,
       "TOTAL KGS": 100,
       "HORA DE COMIENZO": "1899-12-30T15:18:04.000Z",
-      "HORA DE TERMINADO": "",
+      "HORA DE TERMINADO": "1899-12-30T21:48:04.000Z",
       "TIEMPO MUERTO (MINS)": "",
       "MOTIVO": "",
       "COMENTARIOS": ""
@@ -40504,7 +40624,7 @@
       "NO. MAQUINA": 1,
       "TOTAL KGS": 100,
       "HORA DE COMIENZO": "1899-12-30T19:58:04.000Z",
-      "HORA DE TERMINADO": "",
+      "HORA DE TERMINADO": "1899-12-30T21:13:04.000Z",
       "TIEMPO MUERTO (MINS)": "",
       "MOTIVO": "",
       "COMENTARIOS": ""
@@ -40536,7 +40656,7 @@
       "NO. MAQUINA": 1,
       "TOTAL KGS": 100,
       "HORA DE COMIENZO": "1899-12-30T19:58:04.000Z",
-      "HORA DE TERMINADO": "",
+      "HORA DE TERMINADO": "1899-12-30T20:38:04.000Z",
       "TIEMPO MUERTO (MINS)": "",
       "MOTIVO": "",
       "COMENTARIOS": ""
@@ -40552,7 +40672,7 @@
       "NO. MAQUINA": 5,
       "TOTAL KGS": 122,
       "HORA DE COMIENZO": "1899-12-30T19:58:04.000Z",
-      "HORA DE TERMINADO": "",
+      "HORA DE TERMINADO": "1899-12-30T21:13:04.000Z",
       "TIEMPO MUERTO (MINS)": "",
       "MOTIVO": "",
       "COMENTARIOS": ""
@@ -40566,28 +40686,28 @@
       "COLOR": "CAFE",
       "CANTIDAD DE PIEZAS": 218,
       "NO. MAQUINA": 2,
-      "TOTAL KGS": "",
-      "HORA DE COMIENZO": "",
-      "HORA DE TERMINADO": "",
+      "TOTAL KGS": 100,
+      "HORA DE COMIENZO": "1899-12-30T20:18:04.000Z",
+      "HORA DE TERMINADO": "1899-12-30T21:48:04.000Z",
       "TIEMPO MUERTO (MINS)": "",
       "MOTIVO": "",
-      "COMENTARIOS": ""
+      "COMENTARIOS": "FALTO HACER LA ENCYME SE FUE LA LUZ"
     },
     {
       "FOLIO": 833,
       "FECHA": "2026-12-01T08:00:00.000Z",
       "NO. WO": "",
-      "TIPO DE PRENDA": "",
-      "TIPO DE PROCESO": "",
-      "COLOR": "",
-      "CANTIDAD DE PIEZAS": "",
-      "NO. MAQUINA": "",
-      "TOTAL KGS": "",
-      "HORA DE COMIENZO": "",
-      "HORA DE TERMINADO": "",
+      "TIPO DE PRENDA": "SUDADERA C/GORRO",
+      "TIPO DE PROCESO": "SECADO",
+      "COLOR": "CAFE",
+      "CANTIDAD DE PIEZAS": 206,
+      "NO. MAQUINA": 1,
+      "TOTAL KGS": 100,
+      "HORA DE COMIENZO": "1899-12-30T21:13:04.000Z",
+      "HORA DE TERMINADO": "1899-12-30T21:48:04.000Z",
       "TIEMPO MUERTO (MINS)": "",
       "MOTIVO": "",
-      "COMENTARIOS": ""
+      "COMENTARIOS": "NO TERMINO DE SECAR POR FALTA DE LUZ"
     },
     {
       "FOLIO": 834,
@@ -60558,6 +60678,6 @@
       "COMENTARIOS": ""
     }
   ],
-  "generatedAt": "2026-12-01T20:20:45.820Z",
+  "generatedAt": "2026-12-02T09:08:43.185Z",
   "source": "Google Sheets"
 }
