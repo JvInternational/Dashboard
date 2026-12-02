@@ -13870,38 +13870,38 @@
     },
     {
       "FOLIO": 227,
-      "FECHA": "",
-      "CANT. CUADROS": "",
-      "PROCESO": "",
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "CANT. CUADROS": 41,
+      "PROCESO": "REVELADO",
       "ESPECIALIDAD": "",
-      "DEPT": "",
+      "DEPT": "EJEMPLOS",
       "": ""
     },
     {
       "FOLIO": 228,
-      "FECHA": "",
-      "CANT. CUADROS": "",
-      "PROCESO": "",
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "CANT. CUADROS": 38,
+      "PROCESO": "REVELADO",
       "ESPECIALIDAD": "",
-      "DEPT": "",
+      "DEPT": "PRODUCCION",
       "": ""
     },
     {
       "FOLIO": 229,
-      "FECHA": "",
-      "CANT. CUADROS": "",
-      "PROCESO": "",
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "CANT. CUADROS": 85,
+      "PROCESO": "LAVADO",
       "ESPECIALIDAD": "",
-      "DEPT": "",
+      "DEPT": "PRODUCCION",
       "": ""
     },
     {
       "FOLIO": 230,
-      "FECHA": "",
-      "CANT. CUADROS": "",
-      "PROCESO": "",
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "CANT. CUADROS": 85,
+      "PROCESO": "EMULSIONADO",
       "ESPECIALIDAD": "",
-      "DEPT": "",
+      "DEPT": "PRODUCCION",
       "": ""
     },
     {
@@ -23642,13 +23642,85 @@
       "": ""
     },
     {
-      "FOLIO": "",
+      "FOLIO": 198,
       "FECHA": "2026-11-30T08:00:00.000Z",
       "NO. WO": 191624,
       "ESTILO": "TSMC4CNGEN",
       "TIPO DE PRENDA": "PLAYERA ADULTO",
       "TIPO DE EMPAQUE": "BULK PACK",
       "TOTAL": 334,
+      "TIEMPO MUERTO": "",
+      "MOTIVO": "",
+      "": ""
+    },
+    {
+      "FOLIO": 199,
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "NO. WO": 297068,
+      "ESTILO": 39651140,
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "TIPO DE EMPAQUE": "ECOMM",
+      "TOTAL": 215,
+      "TIEMPO MUERTO": "",
+      "MOTIVO": "",
+      "": ""
+    },
+    {
+      "FOLIO": 200,
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "NO. WO": 54395,
+      "ESTILO": "MGN944",
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "TIPO DE EMPAQUE": "BULK PACK",
+      "TOTAL": 420,
+      "TIEMPO MUERTO": "",
+      "MOTIVO": "",
+      "": ""
+    },
+    {
+      "FOLIO": 201,
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "NO. WO": 296216,
+      "ESTILO": 40451060,
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "TIPO DE EMPAQUE": "ECOMM",
+      "TOTAL": 314,
+      "TIEMPO MUERTO": "",
+      "MOTIVO": "",
+      "": ""
+    },
+    {
+      "FOLIO": 202,
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "NO. WO": 54412,
+      "ESTILO": "WGN1555",
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "TIPO DE EMPAQUE": "BULK PACK",
+      "TOTAL": 624,
+      "TIEMPO MUERTO": "",
+      "MOTIVO": "",
+      "": ""
+    },
+    {
+      "FOLIO": 203,
+      "FECHA": "2026-12-01T08:00:00.000Z",
+      "NO. WO": 54415,
+      "ESTILO": "WGN1571",
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "TIPO DE EMPAQUE": "BULK PACK",
+      "TOTAL": 496,
+      "TIEMPO MUERTO": "",
+      "MOTIVO": "",
+      "": ""
+    },
+    {
+      "FOLIO": 204,
+      "FECHA": "",
+      "NO. WO": "",
+      "ESTILO": "",
+      "TIPO DE PRENDA": "",
+      "TIPO DE EMPAQUE": "",
+      "TOTAL": "",
       "TIEMPO MUERTO": "",
       "MOTIVO": "",
       "": ""
@@ -60678,6 +60750,6 @@
       "COMENTARIOS": ""
     }
   ],
-  "generatedAt": "2026-12-02T09:08:43.185Z",
+  "generatedAt": "2026-12-02T16:51:02.395Z",
   "source": "Google Sheets"
 }
