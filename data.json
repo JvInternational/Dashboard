@@ -8099,6 +8099,81 @@
       "TIEMPO MUERTO (MINS)": 15,
       "MOTIVO": "SET UP",
       "COMENTARIOS": ""
+    },
+    {
+      "FOLIO": 540,
+      "FECHA": "2026-12-02T08:00:00.000Z",
+      "NO. WO": 191080,
+      "ESTILO": "HDFCEUKBTT",
+      "CANT. COLORES": 13,
+      "TIPO DE PRENDA": "SUDADERA GORRO",
+      "TIPO DE HIT": "FRENTE",
+      "NO. MAQUINA": 1,
+      "TOTAL": 2883,
+      "ESPECIALIDAD": "",
+      "TIEMPO MUERTO (MINS)": 30,
+      "MOTIVO": "CAMBIO PAPEL/COSTRAS",
+      "COMENTARIOS": "CAMBIO PAPEL X2"
+    },
+    {
+      "FOLIO": 541,
+      "FECHA": "2026-12-02T08:00:00.000Z",
+      "NO. WO": "191631 ",
+      "ESTILO": "TSMBK4DDBZ",
+      "CANT. COLORES": 12,
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "TIPO DE HIT": "FRENTE",
+      "NO. MAQUINA": 3,
+      "TOTAL": 2087,
+      "ESPECIALIDAD": "",
+      "TIEMPO MUERTO (MINS)": 80,
+      "MOTIVO": "FALTA INSUMOS",
+      "COMENTARIOS": "SUAVIZADO DE PINTURAS (20MIN) + SE FUE LA LUZ (30MIN) + MANTENIMIENTO POR PERDIDA DE AIRE (30MIN)"
+    },
+    {
+      "FOLIO": 542,
+      "FECHA": "",
+      "NO. WO": "",
+      "ESTILO": "",
+      "CANT. COLORES": "",
+      "TIPO DE PRENDA": "",
+      "TIPO DE HIT": "",
+      "NO. MAQUINA": "",
+      "TOTAL": "",
+      "ESPECIALIDAD": "",
+      "TIEMPO MUERTO (MINS)": "",
+      "MOTIVO": "",
+      "COMENTARIOS": ""
+    },
+    {
+      "FOLIO": 543,
+      "FECHA": "",
+      "NO. WO": "",
+      "ESTILO": "",
+      "CANT. COLORES": "",
+      "TIPO DE PRENDA": "",
+      "TIPO DE HIT": "",
+      "NO. MAQUINA": "",
+      "TOTAL": "",
+      "ESPECIALIDAD": "",
+      "TIEMPO MUERTO (MINS)": "",
+      "MOTIVO": "",
+      "COMENTARIOS": ""
+    },
+    {
+      "FOLIO": 544,
+      "FECHA": "",
+      "NO. WO": "",
+      "ESTILO": "",
+      "CANT. COLORES": "",
+      "TIPO DE PRENDA": "",
+      "TIPO DE HIT": "",
+      "NO. MAQUINA": "",
+      "TOTAL": "",
+      "ESPECIALIDAD": "",
+      "TIEMPO MUERTO (MINS)": "",
+      "MOTIVO": "",
+      "COMENTARIOS": ""
     }
   ],
   "Neck": [
@@ -11831,6 +11906,26 @@
       "NO. MAQUINA": 1,
       "TOTAL": 639,
       "COMENTARIOS": ""
+    },
+    {
+      "FOLIO": 374,
+      "FECHA": "2026-12-02T08:00:00.000Z",
+      "NO. WO": 192962,
+      "ESTILO": "TSMB81MDBZ",
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "NO. MAQUINA": 1,
+      "TOTAL": 2415,
+      "COMENTARIOS": ""
+    },
+    {
+      "FOLIO": 375,
+      "FECHA": "2026-12-02T08:00:00.000Z",
+      "NO. WO": 192850,
+      "ESTILO": "TSFBJ2EHKC",
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "NO. MAQUINA": 4,
+      "TOTAL": 627,
+      "COMENTARIOS": ""
     }
   ],
   "Cuadros": [
@@ -13906,38 +14001,38 @@
     },
     {
       "FOLIO": 231,
-      "FECHA": "",
-      "CANT. CUADROS": "",
-      "PROCESO": "",
+      "FECHA": "2026-12-02T08:00:00.000Z",
+      "CANT. CUADROS": 18,
+      "PROCESO": "REVELADO",
       "ESPECIALIDAD": "",
-      "DEPT": "",
+      "DEPT": "EJEMPLOS",
       "": ""
     },
     {
       "FOLIO": 232,
-      "FECHA": "",
-      "CANT. CUADROS": "",
-      "PROCESO": "",
+      "FECHA": "2026-12-02T08:00:00.000Z",
+      "CANT. CUADROS": 48,
+      "PROCESO": "REVELADO",
       "ESPECIALIDAD": "",
-      "DEPT": "",
+      "DEPT": "PRODUCCION",
       "": ""
     },
     {
       "FOLIO": 233,
-      "FECHA": "",
-      "CANT. CUADROS": "",
-      "PROCESO": "",
+      "FECHA": "2026-12-02T08:00:00.000Z",
+      "CANT. CUADROS": 104,
+      "PROCESO": "LAVADO",
       "ESPECIALIDAD": "",
-      "DEPT": "",
+      "DEPT": "PRODUCCION",
       "": ""
     },
     {
       "FOLIO": 234,
-      "FECHA": "",
-      "CANT. CUADROS": "",
-      "PROCESO": "",
+      "FECHA": "2026-12-02T08:00:00.000Z",
+      "CANT. CUADROS": 104,
+      "PROCESO": "EMULSIONADO",
       "ESPECIALIDAD": "",
-      "DEPT": "",
+      "DEPT": "PRODUCCION",
       "": ""
     },
     {
@@ -23715,12 +23810,24 @@
     },
     {
       "FOLIO": 204,
-      "FECHA": "",
-      "NO. WO": "",
-      "ESTILO": "",
-      "TIPO DE PRENDA": "",
-      "TIPO DE EMPAQUE": "",
-      "TOTAL": "",
+      "FECHA": "2026-12-02T08:00:00.000Z",
+      "NO. WO": 192850,
+      "ESTILO": "TSFBJ2EHKC",
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "TIPO DE EMPAQUE": "ECOMM",
+      "TOTAL": 627,
+      "TIEMPO MUERTO": "",
+      "MOTIVO": "",
+      "": ""
+    },
+    {
+      "FOLIO": 205,
+      "FECHA": "2026-12-02T08:00:00.000Z",
+      "NO. WO": 191080,
+      "ESTILO": "HDFCEUKBTT",
+      "TIPO DE PRENDA": "SUDADERA GORRO",
+      "TIPO DE EMPAQUE": "PREPACK",
+      "TOTAL": 6027,
       "TIEMPO MUERTO": "",
       "MOTIVO": "",
       "": ""
@@ -60750,6 +60857,6 @@
       "COMENTARIOS": ""
     }
   ],
-  "generatedAt": "2026-12-03T09:08:34.791Z",
+  "generatedAt": "2026-12-03T20:33:30.616Z",
   "source": "Google Sheets"
 }
