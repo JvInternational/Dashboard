@@ -8222,6 +8222,51 @@
     },
     {
       "FOLIO": 548,
+      "FECHA": "2026-12-04T08:00:00.000Z",
+      "NO. WO": 192969,
+      "ESTILO": "TSF23HDLNT",
+      "CANT. COLORES": 12,
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "TIPO DE HIT": "FRENTE",
+      "NO. MAQUINA": 1,
+      "TOTAL": 849,
+      "ESPECIALIDAD": "",
+      "TIEMPO MUERTO (MINS)": 480,
+      "MOTIVO": "FALTA PRENDA",
+      "COMENTARIOS": ""
+    },
+    {
+      "FOLIO": 549,
+      "FECHA": "2026-12-04T08:00:00.000Z",
+      "NO. WO": 54396,
+      "ESTILO": "MGN938",
+      "CANT. COLORES": 3,
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "TIPO DE HIT": "FRENTE",
+      "NO. MAQUINA": 2,
+      "TOTAL": 91,
+      "ESPECIALIDAD": "",
+      "TIEMPO MUERTO (MINS)": 480,
+      "MOTIVO": "FALTA PRENDA",
+      "COMENTARIOS": ""
+    },
+    {
+      "FOLIO": 550,
+      "FECHA": "2026-12-04T08:00:00.000Z",
+      "NO. WO": 192506,
+      "ESTILO": "TSFBW5UPMM",
+      "CANT. COLORES": 5,
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "TIPO DE HIT": "FRENTE",
+      "NO. MAQUINA": 3,
+      "TOTAL": 629,
+      "ESPECIALIDAD": "",
+      "TIEMPO MUERTO (MINS)": 300,
+      "MOTIVO": "FALTA PRENDA",
+      "COMENTARIOS": ""
+    },
+    {
+      "FOLIO": 551,
       "FECHA": "",
       "NO. WO": "",
       "ESTILO": "",
@@ -12006,16 +12051,6 @@
       "NO. MAQUINA": 1,
       "TOTAL": 1422,
       "COMENTARIOS": ""
-    },
-    {
-      "FOLIO": 378,
-      "FECHA": "",
-      "NO. WO": "",
-      "ESTILO": "",
-      "TIPO DE PRENDA": "",
-      "NO. MAQUINA": "",
-      "TOTAL": "",
-      "COMENTARIOS": ""
     }
   ],
   "Cuadros": [
@@ -14163,38 +14198,38 @@
     },
     {
       "FOLIO": 239,
-      "FECHA": "",
-      "CANT. CUADROS": "",
-      "PROCESO": "",
+      "FECHA": "2026-12-04T08:00:00.000Z",
+      "CANT. CUADROS": 45,
+      "PROCESO": "REVELADO",
       "ESPECIALIDAD": "",
-      "DEPT": "",
+      "DEPT": "PRODUCCION",
       "": ""
     },
     {
       "FOLIO": 240,
-      "FECHA": "",
-      "CANT. CUADROS": "",
-      "PROCESO": "",
+      "FECHA": "2026-12-04T08:00:00.000Z",
+      "CANT. CUADROS": 29,
+      "PROCESO": "REVELADO",
       "ESPECIALIDAD": "",
-      "DEPT": "",
+      "DEPT": "EJEMPLOS",
       "": ""
     },
     {
       "FOLIO": 241,
-      "FECHA": "",
-      "CANT. CUADROS": "",
-      "PROCESO": "",
+      "FECHA": "2026-12-04T08:00:00.000Z",
+      "CANT. CUADROS": 95,
+      "PROCESO": "LAVADO",
       "ESPECIALIDAD": "",
-      "DEPT": "",
+      "DEPT": "PRODUCCION",
       "": ""
     },
     {
       "FOLIO": 242,
-      "FECHA": "",
-      "CANT. CUADROS": "",
-      "PROCESO": "",
+      "FECHA": "2026-12-04T08:00:00.000Z",
+      "CANT. CUADROS": 95,
+      "PROCESO": "EMULSIONADO",
       "ESPECIALIDAD": "",
-      "DEPT": "",
+      "DEPT": "PRODUCCION",
       "": ""
     },
     {
@@ -23942,6 +23977,78 @@
       "TIPO DE PRENDA": "PLAYERA ADULTO",
       "TIPO DE EMPAQUE": "BULK PACK",
       "TOTAL": 2415,
+      "TIEMPO MUERTO": "",
+      "MOTIVO": "",
+      "": ""
+    },
+    {
+      "FOLIO": 208,
+      "FECHA": "2026-12-04T08:00:00.000Z",
+      "NO. WO": "191631 ",
+      "ESTILO": "TSMBK4DDBZ",
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "TIPO DE EMPAQUE": "BULK PACK",
+      "TOTAL": 2332,
+      "TIEMPO MUERTO": "",
+      "MOTIVO": "",
+      "": ""
+    },
+    {
+      "FOLIO": 209,
+      "FECHA": "2026-12-04T08:00:00.000Z",
+      "NO. WO": 192506,
+      "ESTILO": "TSFBW5UPMM",
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "TIPO DE EMPAQUE": "BULK PACK",
+      "TOTAL": 629,
+      "TIEMPO MUERTO": "",
+      "MOTIVO": "",
+      "": ""
+    },
+    {
+      "FOLIO": 210,
+      "FECHA": "2026-12-04T08:00:00.000Z",
+      "NO. WO": 192969,
+      "ESTILO": "TSF23HDLNT",
+      "TIPO DE PRENDA": "BABY TEE",
+      "TIPO DE EMPAQUE": "PREPACK",
+      "TOTAL": 1422,
+      "TIEMPO MUERTO": "",
+      "MOTIVO": "",
+      "": ""
+    },
+    {
+      "FOLIO": 211,
+      "FECHA": "2026-12-04T08:00:00.000Z",
+      "NO. WO": 54396,
+      "ESTILO": "MGN938",
+      "TIPO DE PRENDA": "PLAYERA ADULTO",
+      "TIPO DE EMPAQUE": "BULK PACK",
+      "TOTAL": 424,
+      "TIEMPO MUERTO": "",
+      "MOTIVO": "",
+      "": ""
+    },
+    {
+      "FOLIO": 212,
+      "FECHA": "",
+      "NO. WO": "",
+      "ESTILO": "",
+      "TIPO DE PRENDA": "",
+      "TIPO DE EMPAQUE": "",
+      "TOTAL": "",
+      "TIEMPO MUERTO": "",
+      "MOTIVO": "",
+      "": ""
+    },
+    {
+      "FOLIO": 213,
+      "FECHA": "",
+      "NO. WO": "",
+      "ESTILO": "",
+      "TIPO DE PRENDA": "",
+      "TIPO DE EMPAQUE": "",
+      "TOTAL": "",
       "TIEMPO MUERTO": "",
       "MOTIVO": "",
       "": ""
@@ -64289,6 +64396,6 @@
       "COMENTARIOS": ""
     }
   ],
-  "generatedAt": "2026-12-07T09:08:37.726Z",
+  "generatedAt": "2026-12-07T17:54:37.129Z",
   "source": "Google Sheets"
 }
