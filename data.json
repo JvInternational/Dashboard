@@ -46421,7 +46421,7 @@
     },
     {
       "FOLIO": 928,
-      "FECHA": "",
+      "FECHA": "2026-12-10T08:00:00.000Z",
       "NO. WO": "",
       "TIPO DE PRENDA": "",
       "TIPO DE PROCESO": "",
@@ -46437,7 +46437,7 @@
     },
     {
       "FOLIO": 929,
-      "FECHA": "",
+      "FECHA": "2026-12-10T08:00:00.000Z",
       "NO. WO": "",
       "TIPO DE PRENDA": "",
       "TIPO DE PROCESO": "",
@@ -46453,7 +46453,7 @@
     },
     {
       "FOLIO": 930,
-      "FECHA": "",
+      "FECHA": "2026-12-10T08:00:00.000Z",
       "NO. WO": "",
       "TIPO DE PRENDA": "",
       "TIPO DE PROCESO": "",
@@ -64884,6 +64884,6 @@
       "COMENTARIOS": ""
     }
   ],
-  "generatedAt": "2026-12-10T09:08:33.432Z",
+  "generatedAt": "2026-12-10T19:52:51.697Z",
   "source": "Google Sheets"
 }
